@@ -1,0 +1,29 @@
+# Node modules
+node_modules/
+
+# Angular
+.angular/
+dist/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Environment files
+.env
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build outputs
+build/
+coverage/
+
+# Temporary files
+tmp/
+temp/
